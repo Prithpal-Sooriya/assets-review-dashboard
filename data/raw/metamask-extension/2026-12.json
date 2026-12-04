@@ -1,0 +1,4031 @@
+{
+  "schemaVersion": 1,
+  "repo": "MetaMask/metamask-extension",
+  "month": "2026-12",
+  "completeness": "asOfCutoff",
+  "collectedAt": "2026-12-04T06:42:14.000Z",
+  "prCount": 202,
+  "prs": [
+    {
+      "number": 31265,
+      "title": "Add joc-mainnet and joc-testnet logos",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/31265",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2025-03-25T09:55:53Z",
+      "updatedAt": "2026-12-03T03:06:34Z",
+      "closedAt": "2026-12-03T03:06:25Z",
+      "mergedAt": null,
+      "authorLogin": "cuonghx-dev",
+      "labels": [
+        "external-contributor"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 38814,
+      "title": "chore: Fix typo in Korean translation",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/38814",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2025-12-12T15:12:33Z",
+      "updatedAt": "2026-12-04T03:41:30Z",
+      "closedAt": "2026-12-04T03:41:22Z",
+      "mergedAt": null,
+      "authorLogin": "conr2d",
+      "labels": [
+        "external-contributor"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 43070,
+      "title": "feat(ci): add empirical threshold recalibration query",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/43070",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-05-29T17:12:57Z",
+      "updatedAt": "2026-12-01T00:03:41Z",
+      "closedAt": "2026-12-01T00:03:41Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "stale",
+        "INVALID-PR-TEMPLATE",
+        "size-M",
+        "risk:medium"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45064,
+      "title": "chore: bump @metamask/gator-permissions-controller to version 5.0.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45064",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-07-30T23:39:59Z",
+      "updatedAt": "2026-12-01T00:03:35Z",
+      "closedAt": "2026-12-01T00:03:35Z",
+      "mergedAt": null,
+      "authorLogin": "mj-kiwi",
+      "labels": [
+        "stale",
+        "team-delegation",
+        "size-XS",
+        "risk:high"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45432,
+      "title": "fix(benchmarks): log iteration start and failure in `runBenchmarkWithIterations`",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45432",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-11T21:18:23Z",
+      "updatedAt": "2026-12-04T07:00:10Z",
+      "closedAt": "2026-12-04T07:00:01Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S",
+        "risk:low"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45443,
+      "title": "test(benchmarks): port the completed Solana discovery mocks into the benchmark suite",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45443",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-12T09:20:23Z",
+      "updatedAt": "2026-12-04T07:00:04Z",
+      "closedAt": "2026-12-04T07:00:04Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S",
+        "risk:low"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45455,
+      "title": "feat(ci): gate per-commit runs on mocked, measure live on a schedule",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45455",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-12T09:56:27Z",
+      "updatedAt": "2026-12-04T07:00:17Z",
+      "closedAt": "2026-12-04T07:00:06Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-L",
+        "skip-benchmark-gate",
+        "risk:medium"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45460,
+      "title": "fix(ci): run benchmarks when benchmark-owned files change on reused builds",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45460",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-12T10:39:05Z",
+      "updatedAt": "2026-12-04T07:00:10Z",
+      "closedAt": "2026-12-04T07:00:10Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XL",
+        "skip-benchmark-gate"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45462,
+      "title": "test(benchmarks): Fix step timers measuring non-disjoint adjacent spans with nondeterministic boundaries",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45462",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-12T12:17:38Z",
+      "updatedAt": "2026-12-04T07:00:23Z",
+      "closedAt": "2026-12-04T07:00:12Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M",
+        "risk:low"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45643,
+      "title": "feat: integrate PhishingDataService and add migration 224",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45643",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-20T01:38:14Z",
+      "updatedAt": "2026-12-04T00:02:17Z",
+      "closedAt": "2026-12-04T00:02:17Z",
+      "mergedAt": null,
+      "authorLogin": "0xOhm",
+      "labels": [
+        "stale",
+        "INVALID-PR-TEMPLATE",
+        "team-product-safety",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45706,
+      "title": "test(e2e): refactor phishing-detection-redirects.spec.ts to use shared fixtures",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45706",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-08-24T13:49:37Z",
+      "updatedAt": "2026-12-02T00:02:05Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-M",
+        "skip-benchmark-gate"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45707,
+      "title": "test(e2e/tron): add shared fixture session infrastructure",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45707",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-08-24T13:49:40Z",
+      "updatedAt": "2026-12-03T00:04:10Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-L",
+        "skip-benchmark-gate"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45708,
+      "title": "test(e2e/tron): refactor account tests for speed",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45708",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:49:54Z",
+      "updatedAt": "2026-12-03T00:04:08Z",
+      "closedAt": "2026-12-03T00:04:08Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45709,
+      "title": "test(e2e/tron): refactor assets tests for speed",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45709",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:49:56Z",
+      "updatedAt": "2026-12-03T00:04:05Z",
+      "closedAt": "2026-12-03T00:04:05Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45710,
+      "title": "test(e2e/tron): refactor network tests for speed",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45710",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:49:58Z",
+      "updatedAt": "2026-12-03T00:04:03Z",
+      "closedAt": "2026-12-03T00:04:03Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45711,
+      "title": "test(e2e/tron): refactor send tests for speed",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45711",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:50:01Z",
+      "updatedAt": "2026-12-03T00:04:01Z",
+      "closedAt": "2026-12-03T00:04:01Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45712,
+      "title": "test(e2e/tron): refactor swap tests for speed",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45712",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:50:04Z",
+      "updatedAt": "2026-12-03T00:03:58Z",
+      "closedAt": "2026-12-03T00:03:58Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45713,
+      "title": "test(e2e/tron): add activity tests",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45713",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T13:50:06Z",
+      "updatedAt": "2026-12-03T00:03:56Z",
+      "closedAt": "2026-12-03T00:03:56Z",
+      "mergedAt": null,
+      "authorLogin": "ulissesferreira",
+      "labels": [
+        "stale",
+        "team-networks",
+        "size-L",
+        "skip-benchmark-gate"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45735,
+      "title": "feat(perps): restore the whole perps route stack on reopen",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45735",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-24T20:43:56Z",
+      "updatedAt": "2026-12-01T00:03:27Z",
+      "closedAt": "2026-12-01T00:03:27Z",
+      "mergedAt": null,
+      "authorLogin": "Bigshmow",
+      "labels": [
+        "stale",
+        "size-L",
+        "team-perps"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45739,
+      "title": "test: Sync Feature Flag Registry - 2026-08-25 01:29 UTC",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45739",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-25T01:29:30Z",
+      "updatedAt": "2026-12-01T00:03:25Z",
+      "closedAt": "2026-12-01T00:03:25Z",
+      "mergedAt": null,
+      "authorLogin": "github-actions[bot]",
+      "labels": [
+        "stale",
+        "team-qa",
+        "no-changelog",
+        "size-M",
+        "risk:low"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45822,
+      "title": "chore: test non-evm snap bump [DO NOT MERGE]",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45822",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-08-27T04:27:50Z",
+      "updatedAt": "2026-12-03T00:03:53Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "stanleyyconsensys",
+      "labels": [
+        "DO-NOT-MERGE",
+        "stale",
+        "team-networks",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45834,
+      "title": "refactor(rewards): source API base URL from builds.yml instead of environment string",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45834",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-08-27T14:53:58Z",
+      "updatedAt": "2026-12-03T00:03:51Z",
+      "closedAt": "2026-12-03T00:03:51Z",
+      "mergedAt": null,
+      "authorLogin": "VGR-GIT",
+      "labels": [
+        "stale",
+        "size-M",
+        "team-rewards",
+        "risk:medium"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45838,
+      "title": "fix(ramps): sync buy flow across extension surfaces",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45838",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-08-27T16:26:48Z",
+      "updatedAt": "2026-12-01T00:03:22Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "wenfix",
+      "labels": [
+        "team-money-movement",
+        "stale",
+        "size-S",
+        "risk:high"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45908,
+      "title": "fix(benchmarks): exit non-zero when a benchmark fails",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45908",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-08-31T18:42:06Z",
+      "updatedAt": "2026-12-04T07:00:15Z",
+      "closedAt": "2026-12-04T07:00:15Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "stale",
+        "INVALID-PR-TEMPLATE",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45933,
+      "title": "fix(benchmarks): name the tier and CV widening on a ceiling violation",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45933",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-01T14:07:06Z",
+      "updatedAt": "2026-12-04T07:00:18Z",
+      "closedAt": "2026-12-04T07:00:18Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "stale",
+        "INVALID-PR-TEMPLATE",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 45967,
+      "title": "DO NOT MERGE - perps hw support with agent wallet",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/45967",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-09-02T14:22:11Z",
+      "updatedAt": "2026-12-03T00:03:48Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "montelaidev",
+      "labels": [
+        "DO-NOT-MERGE",
+        "team-accounts-framework",
+        "stale",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46079,
+      "title": "feat: add XGR Mainnet network identity",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46079",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-09-04T14:38:37Z",
+      "updatedAt": "2026-12-02T17:42:34Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "oliverboehm-xgr",
+      "labels": [
+        "external-contributor"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46145,
+      "title": "fix(content): replace \"fiat\" with \"local currency\" in extension locale strings",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46145",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-09-08T14:14:21Z",
+      "updatedAt": "2026-12-02T14:11:36Z",
+      "closedAt": "2026-12-02T14:11:27Z",
+      "mergedAt": null,
+      "authorLogin": "alidotforrest",
+      "labels": [
+        "team-core-extension-ux",
+        "size-XS",
+        "pr-not-ready-for-e2e"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46205,
+      "title": "feat: social login user pwd change flow update",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46205",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-09-09T21:15:49Z",
+      "updatedAt": "2026-12-01T11:50:48Z",
+      "closedAt": "2026-12-01T11:50:39Z",
+      "mergedAt": "2026-12-01T11:50:39Z",
+      "authorLogin": "lwin-kyaw",
+      "labels": [
+        "team-onboarding",
+        "size-XL",
+        "risk:critical"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46283,
+      "title": "feat(benchmarks): measure swap steps in the browser, not the harness",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46283",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-11T16:07:40Z",
+      "updatedAt": "2026-12-04T07:00:20Z",
+      "closedAt": "2026-12-04T07:00:20Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46309,
+      "title": "chore(assets): remove legacy controller state",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46309",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-09-14T11:11:09Z",
+      "updatedAt": "2026-12-03T14:12:40Z",
+      "closedAt": "2026-12-03T14:12:32Z",
+      "mergedAt": "2026-12-03T14:12:32Z",
+      "authorLogin": "salimtb",
+      "labels": [
+        "team-assets",
+        "size-XL"
+      ],
+      "additions": 609,
+      "deletions": 720,
+      "changedFiles": 22,
+      "reviews": [
+        {
+          "id": 6151480869,
+          "state": "DISMISSED",
+          "submittedAt": "2026-12-02T13:16:51Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6167649091,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T10:10:07Z",
+          "authorLogin": "sahar-fehri"
+        }
+      ]
+    },
+    {
+      "number": 46380,
+      "title": "chore(ui): migrate remaining Label usages to MMDS",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46380",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-09-16T12:04:44Z",
+      "updatedAt": "2026-12-02T10:46:23Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "AndyMBridges",
+      "labels": [
+        "team-core-extension-ux",
+        "no-changelog",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46382,
+      "title": "chore(ui): migrate import-account Text to MMDS",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46382",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-09-16T12:44:27Z",
+      "updatedAt": "2026-12-02T10:46:12Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "AndyMBridges",
+      "labels": [
+        "team-core-extension-ux",
+        "no-changelog",
+        "size-S",
+        "risk:high"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46396,
+      "title": "feat(confirmations): pay with Solana in MetaMask Pay (CONF-1945)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46396",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-09-16T16:58:28Z",
+      "updatedAt": "2026-12-02T16:42:55Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "pedronfigueiredo",
+      "labels": [
+        "team-confirmations",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46400,
+      "title": "fix: steer passkey setup copy toward PRF-capable providers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46400",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-16T18:30:39Z",
+      "updatedAt": "2026-12-02T03:34:46Z",
+      "closedAt": "2026-12-02T03:34:38Z",
+      "mergedAt": null,
+      "authorLogin": "gettelmm",
+      "labels": [
+        "team-onboarding",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46615,
+      "title": "feat(onboarding): add opt-in CL24 DKM compute benchmark",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46615",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-09-24T10:06:25Z",
+      "updatedAt": "2026-12-02T03:35:02Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "matthiasgeihs",
+      "labels": [
+        "no-changelog",
+        "size-XL",
+        "team-mfa"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46677,
+      "title": "feat(benchmarks): read the account list spans from Sentry in the onboarding import benchmark",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46677",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-25T12:02:47Z",
+      "updatedAt": "2026-12-04T07:00:31Z",
+      "closedAt": "2026-12-04T07:00:22Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46679,
+      "title": "feat(benchmarks): measure the import-SRP-home account menu step from an app span",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46679",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-25T12:03:00Z",
+      "updatedAt": "2026-12-04T07:00:25Z",
+      "closedAt": "2026-12-04T07:00:25Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46680,
+      "title": "docs(benchmarks): record why no onboarding-new-wallet step converts to a trace span",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46680",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-09-25T12:03:08Z",
+      "updatedAt": "2026-12-04T07:00:37Z",
+      "closedAt": "2026-12-04T07:00:28Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46761,
+      "title": "chore: Update coverage.json",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46761",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-09-29T00:24:39Z",
+      "updatedAt": "2026-12-04T00:24:03Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "metamask-ci[bot]",
+      "labels": [
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46787,
+      "title": "feat(money): migrate the money account onto an MPC keyring (POC)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46787",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-09-29T12:36:03Z",
+      "updatedAt": "2026-12-02T03:35:23Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "matthiasgeihs",
+      "labels": [
+        "team-mfa"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46844,
+      "title": "feat(benchmarks): Retain per-iteration timer values for admission checks",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46844",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-10-01T14:23:47Z",
+      "updatedAt": "2026-12-01T14:13:44Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-L",
+        "skip-release-validation",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46898,
+      "title": "feat: braze sdk integration",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46898",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-10-06T14:39:51Z",
+      "updatedAt": "2026-12-02T16:06:16Z",
+      "closedAt": "2026-12-02T16:04:24Z",
+      "mergedAt": null,
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-XL",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46907,
+      "title": "feat(analytics): attach canonical profile identity to segment events",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46907",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-10-07T09:05:20Z",
+      "updatedAt": "2026-12-03T12:58:18Z",
+      "closedAt": "2026-12-03T12:58:08Z",
+      "mergedAt": "2026-12-03T12:58:08Z",
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-S",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46968,
+      "title": "perf: initialize Rive WASM when requested",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46968",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-10-08T22:02:45Z",
+      "updatedAt": "2026-12-03T18:47:58Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46970,
+      "title": "perf: lazy load the Snap date-time picker",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46970",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-10-08T22:51:39Z",
+      "updatedAt": "2026-12-01T17:44:48Z",
+      "closedAt": "2026-12-01T16:21:13Z",
+      "mergedAt": "2026-12-01T16:21:12Z",
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 46971,
+      "title": "perf: lazy load the QR scanner modal",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/46971",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-10-08T23:19:49Z",
+      "updatedAt": "2026-12-03T06:48:43Z",
+      "closedAt": "2026-12-03T06:48:34Z",
+      "mergedAt": "2026-12-03T06:48:34Z",
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47064,
+      "title": "ci(perf): stop two gated CLS metrics scoring PASS on no data",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47064",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-10-13T18:07:14Z",
+      "updatedAt": "2026-12-04T07:00:32Z",
+      "closedAt": "2026-12-04T07:00:32Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47065,
+      "title": "ci(perf): distinguish an uncovered baseline from no regressions in the build announce",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47065",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-10-13T18:11:33Z",
+      "updatedAt": "2026-12-04T07:00:43Z",
+      "closedAt": "2026-12-04T07:00:35Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47093,
+      "title": "feat: Add hardware wallet account from the account list",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47093",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-10-14T19:24:48Z",
+      "updatedAt": "2026-12-01T22:10:31Z",
+      "closedAt": "2026-12-01T22:10:22Z",
+      "mergedAt": "2026-12-01T22:10:22Z",
+      "authorLogin": "owencraston",
+      "labels": [
+        "team-accounts-framework",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47101,
+      "title": "ci: compile the benchmark quality gate from the pull request's base commit",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47101",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-10-15T09:34:00Z",
+      "updatedAt": "2026-12-04T07:00:48Z",
+      "closedAt": "2026-12-04T07:00:38Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47102,
+      "title": "feat(benchmarks): record runner provenance and a CPU calibration probe in every artifact",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47102",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-10-15T09:34:14Z",
+      "updatedAt": "2026-12-04T07:00:42Z",
+      "closedAt": "2026-12-04T07:00:42Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47538,
+      "title": "test: fix flaky test waitForBrowserAlert when alert is already open",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47538",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-02T13:58:02Z",
+      "updatedAt": "2026-12-02T10:15:54Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47586,
+      "title": "feat: show extension updates as a full-screen takeover",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47586",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-03T13:54:14Z",
+      "updatedAt": "2026-12-02T14:15:15Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "aorlovskiy",
+      "labels": [
+        "team-core-extension-ux",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47601,
+      "title": "bump(build): update LavaMoat dependencies and webpack",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47601",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-03T22:22:30Z",
+      "updatedAt": "2026-12-03T15:01:44Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "blocked",
+        "area-buildSystem",
+        "dependencies",
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47604,
+      "title": "feat(assets-controller): add real time market stats",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47604",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-04T00:21:29Z",
+      "updatedAt": "2026-12-01T07:46:02Z",
+      "closedAt": "2026-12-01T07:45:54Z",
+      "mergedAt": "2026-12-01T07:45:54Z",
+      "authorLogin": "Kriys94",
+      "labels": [
+        "team-assets",
+        "no-changelog",
+        "size-XL"
+      ],
+      "additions": 2380,
+      "deletions": 478,
+      "changedFiles": 50,
+      "reviews": [
+        {
+          "id": 6081114937,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:31Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115104,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:32Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115257,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:34Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115444,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:36Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115605,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:38Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115748,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:39Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081115935,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:41Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081116130,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:43Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081116283,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:45Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6081116433,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-26T22:26:47Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6087934389,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-27T12:12:20Z",
+          "authorLogin": "sahar-fehri"
+        },
+        {
+          "id": 6089469951,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-27T14:15:47Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6089532829,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-27T14:20:11Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6089625062,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-27T14:27:44Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6090039803,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-27T15:01:07Z",
+          "authorLogin": "sahar-fehri"
+        },
+        {
+          "id": 6116278970,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-30T16:35:16Z",
+          "authorLogin": "sahar-fehri"
+        },
+        {
+          "id": 6119941085,
+          "state": "APPROVED",
+          "submittedAt": "2026-11-30T20:26:07Z",
+          "authorLogin": "sahar-fehri"
+        }
+      ]
+    },
+    {
+      "number": 47623,
+      "title": "chore(swaps): remove unused legacy UI and Redux slice",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47623",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-04T16:21:02Z",
+      "updatedAt": "2026-12-04T07:00:07Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "type-refactor",
+        "area-UI",
+        "area-swaps",
+        "team-extension-platform",
+        "no-changelog",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47628,
+      "title": "refactor(multichain-accounts): use native popover for address rows list",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47628",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-04T20:07:56Z",
+      "updatedAt": "2026-12-01T19:34:17Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "n3ps",
+      "labels": [
+        "team-core-extension-ux",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47649,
+      "title": "chore: remove the unused extension update modal",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47649",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-05T14:36:00Z",
+      "updatedAt": "2026-12-02T14:20:53Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "aorlovskiy",
+      "labels": [
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47653,
+      "title": "feat: cover notification confirmations with the update takeover",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47653",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-05T15:46:38Z",
+      "updatedAt": "2026-12-01T14:02:37Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "aorlovskiy",
+      "labels": [
+        "team-extension-platform",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47693,
+      "title": "test(stellar): add activity E2E cluster and Horizon tx fixtures",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47693",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-06T10:00:48Z",
+      "updatedAt": "2026-12-01T09:15:17Z",
+      "closedAt": "2026-12-01T09:15:02Z",
+      "mergedAt": "2026-12-01T09:15:02Z",
+      "authorLogin": "khanti42",
+      "labels": [
+        "size-L",
+        "team-emerging-opportunities"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47745,
+      "title": "test(e2e): add Stellar Swap E2E with bridge quote mocks",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47745",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-09T15:05:55Z",
+      "updatedAt": "2026-12-02T12:27:42Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "khanti42",
+      "labels": [
+        "size-L",
+        "team-emerging-opportunities"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47746,
+      "title": "feat(e2e): add Stellar Send E2E (XLM/USDC + Snap confirm)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47746",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-09T15:06:39Z",
+      "updatedAt": "2026-12-01T09:15:07Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "khanti42",
+      "labels": [
+        "size-L",
+        "team-emerging-opportunities"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47760,
+      "title": "test: type E2E API mocks and sync their shapes with the live APIs (MMQA-2037)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47760",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-09T17:09:21Z",
+      "updatedAt": "2026-12-03T08:19:07Z",
+      "closedAt": "2026-12-03T08:18:51Z",
+      "mergedAt": "2026-12-03T08:18:51Z",
+      "authorLogin": "javiergarciavera",
+      "labels": [
+        "team-qa",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47829,
+      "title": "feat(benchmarks): record long animation frames in benchmark results",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47829",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-11-11T10:38:34Z",
+      "updatedAt": "2026-12-04T07:00:55Z",
+      "closedAt": "2026-12-04T07:00:44Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47931,
+      "title": "bump: upgrade multichain-api-middleware to 5.1.2 and drop resolutions",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47931",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-13T11:24:42Z",
+      "updatedAt": "2026-12-02T13:28:06Z",
+      "closedAt": "2026-12-02T13:27:56Z",
+      "mergedAt": "2026-12-02T13:27:56Z",
+      "authorLogin": "cryptodev-2s",
+      "labels": [
+        "size-M",
+        "team-core-platform"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 47975,
+      "title": "test(sentry): Require span nesting checks to assert temporal containment",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/47975",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-16T13:04:36Z",
+      "updatedAt": "2026-12-02T15:29:28Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48016,
+      "title": "chore(assets-controller): use preview builds",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48016",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-11-17T11:22:15Z",
+      "updatedAt": "2026-12-01T09:37:13Z",
+      "closedAt": "2026-12-01T09:37:05Z",
+      "mergedAt": null,
+      "authorLogin": "Kriys94",
+      "labels": [
+        "team-assets",
+        "no-changelog",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48023,
+      "title": "fix(assets): show perps Long/Short for stock/RWA tokens",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48023",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-17T14:36:39Z",
+      "updatedAt": "2026-12-01T09:15:11Z",
+      "closedAt": "2026-12-01T09:15:02Z",
+      "mergedAt": "2026-12-01T09:15:02Z",
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 157,
+      "deletions": 72,
+      "changedFiles": 9,
+      "reviews": [
+        {
+          "id": 5951167508,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-18T05:14:30Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 5958097196,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T14:00:06Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 5958116920,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T14:01:21Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 5958166742,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T14:04:27Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 5958167461,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T14:04:30Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 5966302111,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T22:35:27Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 5966418485,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-18T22:46:10Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6108693123,
+          "state": "APPROVED",
+          "submittedAt": "2026-11-30T08:10:34Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48050,
+      "title": "fix(benchmarks): asset flows not measuring click long tasks",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48050",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-18T04:49:24Z",
+      "updatedAt": "2026-12-01T16:24:04Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-L",
+        "skip-release-validation",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48051,
+      "title": "ci(benchmarks): Catch slow drift on main against a pinned reference build",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48051",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-11-18T05:46:31Z",
+      "updatedAt": "2026-12-04T07:00:48Z",
+      "closedAt": "2026-12-04T07:00:48Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48052,
+      "title": "ci(benchmarks): Check each benchmark job against a stable-runner spec",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48052",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-11-18T06:27:59Z",
+      "updatedAt": "2026-12-04T07:01:03Z",
+      "closedAt": "2026-12-04T07:00:51Z",
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48082,
+      "title": "chore(deps): Bump `@sentry/*` from `10.38.0` to `10.53.0`",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48082",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-18T17:20:54Z",
+      "updatedAt": "2026-12-04T07:01:09Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XL",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48107,
+      "title": "test(benchmarks): Add mock levers, per-flow iterations and Sentry-envelope timers for admission runs",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48107",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-19T11:31:29Z",
+      "updatedAt": "2026-12-01T14:19:47Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XL",
+        "skip-release-validation",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48109,
+      "title": "chore: New Crowdin Translations by GitHub Action",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48109",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-19T12:05:34Z",
+      "updatedAt": "2026-12-04T00:12:35Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "metamaskbot",
+      "labels": [
+        "team-bots",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48117,
+      "title": "feat(send): focus the recipient address field on send render",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48117",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-19T14:29:17Z",
+      "updatedAt": "2026-12-01T06:35:00Z",
+      "closedAt": "2026-12-01T06:34:51Z",
+      "mergedAt": "2026-12-01T06:34:51Z",
+      "authorLogin": "darkwing",
+      "labels": [
+        "external-contributor"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48124,
+      "title": "test: split the send asset picker out of SendPage",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48124",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-19T16:09:28Z",
+      "updatedAt": "2026-12-03T09:18:16Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "seaona",
+      "labels": [
+        "team-qa",
+        "no-changelog",
+        "size-XL",
+        "e2e-maintenance"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48136,
+      "title": "ci(benchmarks): add paired base/head build prep for detecting per-commit performance changes",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48136",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-19T20:32:30Z",
+      "updatedAt": "2026-12-01T05:35:44Z",
+      "closedAt": "2026-12-01T05:35:32Z",
+      "mergedAt": "2026-12-01T05:35:32Z",
+      "authorLogin": "HowardBraham",
+      "labels": [
+        "team-extension-platform",
+        "size-L",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48137,
+      "title": "ci(benchmarks): add a detector that alerts Slack when one main commit changes startup performance",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48137",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-19T20:32:33Z",
+      "updatedAt": "2026-12-01T05:35:47Z",
+      "closedAt": "2026-12-01T05:35:32Z",
+      "mergedAt": "2026-12-01T05:35:32Z",
+      "authorLogin": "HowardBraham",
+      "labels": [
+        "team-extension-platform",
+        "size-XL",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48149,
+      "title": "chore: test ethereumjs util bump previews from core #11659",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48149",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-20T10:05:14Z",
+      "updatedAt": "2026-12-02T16:57:23Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "cryptodev-2s",
+      "labels": [
+        "size-S",
+        "team-core-platform"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48156,
+      "title": "ci(benchmarks): Run the Chrome benchmark presets daily on a 2× throttled CPU",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48156",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-20T12:04:12Z",
+      "updatedAt": "2026-12-01T14:23:59Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "DO-NOT-MERGE",
+        "size-XL",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48162,
+      "title": "fix(webpack): harden native-node launch path resolution",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48162",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-11-20T15:55:02Z",
+      "updatedAt": "2026-12-03T12:27:21Z",
+      "closedAt": "2026-12-03T12:27:10Z",
+      "mergedAt": null,
+      "authorLogin": "gauthierpetetin",
+      "labels": [
+        "team-extension-platform",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48215,
+      "title": "feat: offline banner",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48215",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T01:07:26Z",
+      "updatedAt": "2026-12-01T05:53:56Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "n3ps",
+      "labels": [
+        "team-core-extension-ux",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48216,
+      "title": "feat(subscription): add Money Account Plus benefit bindings",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48216",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T07:22:51Z",
+      "updatedAt": "2026-12-02T10:02:03Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "tuna1207",
+      "labels": [
+        "size-M",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48218,
+      "title": "bump: money-account-upgrade-controller to ^7.0.0 and chomp-api-service to ^7.1.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48218",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-11-24T08:12:13Z",
+      "updatedAt": "2026-12-01T10:03:01Z",
+      "closedAt": "2026-12-01T10:02:45Z",
+      "mergedAt": null,
+      "authorLogin": "tuna1207",
+      "labels": [
+        "size-XS",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48229,
+      "title": "feat(subscription): add Money Account Plus subscription handlers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48229",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T14:15:28Z",
+      "updatedAt": "2026-12-02T02:23:21Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "tuna1207",
+      "labels": [
+        "size-L",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48233,
+      "title": "feat(asset): Define Market Insights events and card tracking",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48233",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-24T14:35:42Z",
+      "updatedAt": "2026-12-01T10:28:46Z",
+      "closedAt": "2026-12-01T10:28:37Z",
+      "mergedAt": "2026-12-01T10:28:37Z",
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 402,
+      "deletions": 0,
+      "changedFiles": 4,
+      "reviews": [
+        {
+          "id": 6042898548,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:06:43Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6054820614,
+          "state": "APPROVED",
+          "submittedAt": "2026-11-25T09:19:53Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48234,
+      "title": "feat(asset): Add sliding text carousel",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48234",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-24T14:36:54Z",
+      "updatedAt": "2026-12-04T05:57:04Z",
+      "closedAt": "2026-12-04T05:56:56Z",
+      "mergedAt": "2026-12-04T05:56:56Z",
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-L"
+      ],
+      "additions": 730,
+      "deletions": 0,
+      "changedFiles": 9,
+      "reviews": [
+        {
+          "id": 6043010053,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010061,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010073,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010077,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010079,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010085,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010100,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6054864895,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T09:23:02Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6108714641,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-30T08:12:17Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6152183345,
+          "state": "DISMISSED",
+          "submittedAt": "2026-12-02T13:55:47Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6167973090,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T10:30:09Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48235,
+      "title": "feat(asset): Add Market Insights entry card and skeleton",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48235",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-24T14:38:09Z",
+      "updatedAt": "2026-12-01T08:28:14Z",
+      "closedAt": "2026-12-01T08:28:06Z",
+      "mergedAt": "2026-12-01T08:28:06Z",
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 381,
+      "deletions": 0,
+      "changedFiles": 8,
+      "reviews": [
+        {
+          "id": 6043010066,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010099,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6054904488,
+          "state": "APPROVED",
+          "submittedAt": "2026-11-25T09:25:39Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48236,
+      "title": "feat(asset): Add Market Insights disclaimer",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48236",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-24T14:39:33Z",
+      "updatedAt": "2026-12-03T10:19:14Z",
+      "closedAt": "2026-12-03T10:19:05Z",
+      "mergedAt": "2026-12-03T10:19:05Z",
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 132,
+      "deletions": 0,
+      "changedFiles": 4,
+      "reviews": [
+        {
+          "id": 6054942091,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T09:27:43Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6109578800,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-30T09:23:16Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6166794085,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T09:17:37Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48238,
+      "title": "feat(asset): Add Market Insights formatting helpers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48238",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T14:42:44Z",
+      "updatedAt": "2026-12-02T13:36:05Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 351,
+      "deletions": 0,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6042778326,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T15:59:19Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010093,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6055295092,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T09:51:26Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6151820118,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-02T13:36:05Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48240,
+      "title": "feat(asset): Add Market Insights view header and skeleton",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48240",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T14:44:15Z",
+      "updatedAt": "2026-12-04T05:56:55Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 955,
+      "deletions": 0,
+      "changedFiles": 14,
+      "reviews": [
+        {
+          "id": 6043010091,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010139,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6055331595,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T09:53:55Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48245,
+      "title": "feat(asset): Add Market Insights feedback modal",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48245",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T14:50:23Z",
+      "updatedAt": "2026-12-02T13:52:35Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 492,
+      "deletions": 0,
+      "changedFiles": 4,
+      "reviews": [
+        {
+          "id": 6043010104,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6043010146,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6055405860,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T09:58:27Z",
+          "authorLogin": "dawnseeker8"
+        },
+        {
+          "id": 6152123095,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-02T13:52:35Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48246,
+      "title": "feat(asset): Track Market Insights view interactions",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48246",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-24T14:52:39Z",
+      "updatedAt": "2026-12-01T10:28:42Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "Prithpal-Sooriya",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 815,
+      "deletions": 0,
+      "changedFiles": 6,
+      "reviews": [
+        {
+          "id": 6043010144,
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-24T16:13:33Z",
+          "authorLogin": "Prithpal-Sooriya"
+        },
+        {
+          "id": 6055435599,
+          "state": "DISMISSED",
+          "submittedAt": "2026-11-25T10:00:27Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48286,
+      "title": "fix(content): tell users no app or website needs their secrets to sign in",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48286",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-25T16:03:34Z",
+      "updatedAt": "2026-12-02T21:14:47Z",
+      "closedAt": "2026-12-02T21:14:37Z",
+      "mergedAt": "2026-12-02T21:14:37Z",
+      "authorLogin": "alidotforrest",
+      "labels": [
+        "team-application-security",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48290,
+      "title": "ci(benchmarks): Alert Slack when one main commit slows a critical user flow",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48290",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-25T16:39:12Z",
+      "updatedAt": "2026-12-03T16:35:46Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "DO-NOT-MERGE",
+        "team-extension-platform",
+        "size-XL",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48293,
+      "title": "chore: flag spacing off the 4px grid in ESLint",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48293",
+      "state": "CLOSED",
+      "draft": true,
+      "createdAt": "2026-11-25T18:18:18Z",
+      "updatedAt": "2026-12-03T21:21:09Z",
+      "closedAt": "2026-12-03T21:20:55Z",
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48300,
+      "title": "chore: update bridge controllers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48300",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-26T00:26:09Z",
+      "updatedAt": "2026-12-01T19:53:19Z",
+      "closedAt": "2026-12-01T19:53:09Z",
+      "mergedAt": "2026-12-01T19:53:09Z",
+      "authorLogin": "micaelae",
+      "labels": [
+        "team-swaps-and-bridge",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48312,
+      "title": "fix(rewards): accept hyphenated referral codes in deep links",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48312",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-26T13:40:41Z",
+      "updatedAt": "2026-12-01T19:19:19Z",
+      "closedAt": "2026-12-01T19:19:09Z",
+      "mergedAt": "2026-12-01T19:19:09Z",
+      "authorLogin": "VGR-GIT",
+      "labels": [
+        "size-S",
+        "team-rewards"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48319,
+      "title": "feat(braze): add Braze identity service",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48319",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-26T16:07:47Z",
+      "updatedAt": "2026-12-02T17:33:06Z",
+      "closedAt": "2026-12-02T17:33:03Z",
+      "mergedAt": "2026-12-02T17:33:03Z",
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-XL",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48320,
+      "title": "feat(snaps): wire preinstalled Braze snap configuration",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48320",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-26T17:43:41Z",
+      "updatedAt": "2026-12-01T17:38:48Z",
+      "closedAt": "2026-12-01T17:38:36Z",
+      "mergedAt": "2026-12-01T17:38:36Z",
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-S",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48324,
+      "title": "release: 13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48324",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-26T20:04:27Z",
+      "updatedAt": "2026-12-04T03:06:12Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "metamaskbot",
+      "labels": [
+        "team-bots",
+        "release-13.60.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48326,
+      "title": "chore: remove Storybook dependencies, configuration and docs",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48326",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-26T21:45:55Z",
+      "updatedAt": "2026-12-03T02:39:28Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48336,
+      "title": "chore: consolidate interval and line-range mappings and remove dead code",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48336",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-27T10:25:29Z",
+      "updatedAt": "2026-12-01T14:09:44Z",
+      "closedAt": "2026-12-01T14:09:34Z",
+      "mergedAt": "2026-12-01T14:09:33Z",
+      "authorLogin": "sahar-fehri",
+      "labels": [
+        "team-assets",
+        "size-L"
+      ],
+      "additions": 586,
+      "deletions": 359,
+      "changedFiles": 20,
+      "reviews": [
+        {
+          "id": 6129406716,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T10:28:06Z",
+          "authorLogin": "Kriys94"
+        },
+        {
+          "id": 6129987381,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T11:05:16Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48341,
+      "title": "feat(ledger): enforce single Ledger model at connect and import",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48341",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-27T12:47:42Z",
+      "updatedAt": "2026-12-02T10:59:32Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "montelaidev",
+      "labels": [
+        "team-accounts-framework",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48344,
+      "title": "fix(qr-sync): only allow whole-wallet or private-key account selection",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48344",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-27T15:20:30Z",
+      "updatedAt": "2026-12-01T10:31:16Z",
+      "closedAt": "2026-12-01T10:31:07Z",
+      "mergedAt": "2026-12-01T10:31:07Z",
+      "authorLogin": "NidhiKJha",
+      "labels": [
+        "INVALID-PR-TEMPLATE",
+        "team-core-extension-ux",
+        "size-M"
+      ],
+      "additions": 171,
+      "deletions": 15,
+      "changedFiles": 4,
+      "reviews": [
+        {
+          "id": 6128957160,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T10:01:20Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48347,
+      "title": "chore: add Knip dead-code check with committed baseline",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48347",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-27T20:16:37Z",
+      "updatedAt": "2026-12-01T19:28:34Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48351,
+      "title": "chore: remove core platform Storybook stories",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48351",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-27T21:03:31Z",
+      "updatedAt": "2026-12-02T13:59:24Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48354,
+      "title": "chore: remove swaps Storybook stories",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48354",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-27T21:03:44Z",
+      "updatedAt": "2026-12-01T10:16:02Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48357,
+      "title": "chore: remove Storybook stories from ui/pages",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48357",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-27T21:03:57Z",
+      "updatedAt": "2026-12-01T10:04:18Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48366,
+      "title": "chore: enforce tailwindcss rule set across ui with bulk suppressions",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48366",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T01:31:43Z",
+      "updatedAt": "2026-12-04T05:04:07Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XL",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48367,
+      "title": "refactor(ui): fix tailwindcss/no-unnecessary-arbitrary-value violations",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48367",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-11-30T02:28:44Z",
+      "updatedAt": "2026-12-04T04:37:42Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48389,
+      "title": "test: upgrade default hardfork to Glamsterdam",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48389",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T08:32:04Z",
+      "updatedAt": "2026-12-01T08:29:30Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "seaona",
+      "labels": [
+        "team-qa",
+        "no-changelog",
+        "size-L",
+        "e2e-maintenance"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48390,
+      "title": "test: migrate from @viem/anvil deprecated to use prool for managing our Anvil servers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48390",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T08:47:53Z",
+      "updatedAt": "2026-12-03T17:55:38Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "seaona",
+      "labels": [
+        "team-qa",
+        "no-changelog",
+        "size-S",
+        "e2e-maintenance"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48391,
+      "title": "refactor(money): replace FTUE entry point with a discriminated origin",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48391",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-30T12:02:42Z",
+      "updatedAt": "2026-12-02T15:07:18Z",
+      "closedAt": "2026-12-02T15:06:59Z",
+      "mergedAt": "2026-12-02T15:06:59Z",
+      "authorLogin": "ffmcgee725",
+      "labels": [
+        "team-earn",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48394,
+      "title": "feat(benchmarks): Report `heroPainted` in both startup flows",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48394",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T14:07:46Z",
+      "updatedAt": "2026-12-01T14:19:16Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "DO-NOT-MERGE",
+        "team-extension-platform",
+        "size-M",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48395,
+      "title": "feat(benchmarks): Measure the bridge, add-account and asset chart steps with in-page step timers",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48395",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T14:08:22Z",
+      "updatedAt": "2026-12-01T14:19:04Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "DO-NOT-MERGE",
+        "team-extension-platform",
+        "size-XL",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48397,
+      "title": "fix(confirmations): detect SIWE in plain text personal_sign messages",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48397",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T14:13:09Z",
+      "updatedAt": "2026-12-03T16:37:19Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "pedronfigueiredo",
+      "labels": [
+        "team-confirmations",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48398,
+      "title": "feat: add navigation to perps home and metrics after Hyperliquid connection bar tx",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48398",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-30T14:59:55Z",
+      "updatedAt": "2026-12-02T15:07:10Z",
+      "closedAt": "2026-12-02T15:06:59Z",
+      "mergedAt": "2026-12-02T15:06:59Z",
+      "authorLogin": "ameliejyc",
+      "labels": [
+        "team-core-extension-ux",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48399,
+      "title": "refactor(assets): remove balance refresh workarounds",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48399",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T15:01:48Z",
+      "updatedAt": "2026-12-03T14:40:10Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "Kriys94",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48400,
+      "title": "fix(mfa): update passkey copy and show On status for authenticator app",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48400",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-11-30T15:21:30Z",
+      "updatedAt": "2026-12-01T15:47:30Z",
+      "closedAt": "2026-12-01T15:47:19Z",
+      "mergedAt": "2026-12-01T15:47:18Z",
+      "authorLogin": "mathieuartu",
+      "labels": [
+        "team-accounts-framework",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48401,
+      "title": "feat(subscription): separate Money sign-ups from paid access",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48401",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T17:42:34Z",
+      "updatedAt": "2026-12-02T03:01:21Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "tuna1207",
+      "labels": [
+        "size-L",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48402,
+      "title": "test(solana): send e2e",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48402",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-11-30T18:30:18Z",
+      "updatedAt": "2026-12-01T11:27:01Z",
+      "closedAt": "2026-12-01T11:26:53Z",
+      "mergedAt": null,
+      "authorLogin": "taran-a",
+      "labels": [
+        "team-networks",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48405,
+      "title": "build(deps): bump @metamask/utils from 12.0.2 to 12.1.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48405",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-11-30T19:26:23Z",
+      "updatedAt": "2026-12-03T08:53:06Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "dependabot[bot]",
+      "labels": [
+        "dependencies",
+        "team-bots",
+        "size-XS",
+        "javascript"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48408,
+      "title": "test: Sync Feature Flag Registry - 2026-12-01 01:17 UTC",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48408",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T01:18:02Z",
+      "updatedAt": "2026-12-01T08:31:46Z",
+      "closedAt": "2026-12-01T08:31:38Z",
+      "mergedAt": "2026-12-01T08:31:38Z",
+      "authorLogin": "github-actions[bot]",
+      "labels": [
+        "team-qa",
+        "no-changelog",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48409,
+      "title": "refactor: seedless-onboarding-service",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48409",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T03:12:50Z",
+      "updatedAt": "2026-12-01T12:49:15Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "lwin-kyaw",
+      "labels": [
+        "team-onboarding",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48413,
+      "title": "fix: reserve gas fee token cost when sending max ERC-20 paid with same token",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48413",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T09:27:43Z",
+      "updatedAt": "2026-12-02T16:10:14Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "OGPoyraz",
+      "labels": [
+        "team-confirmations",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48414,
+      "title": "test(solana): send sol e2e",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48414",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T09:43:22Z",
+      "updatedAt": "2026-12-03T17:51:47Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "taran-a",
+      "labels": [
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48415,
+      "title": "feat: make side nav account setting button go straight to manage accounts page",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48415",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T09:55:46Z",
+      "updatedAt": "2026-12-01T14:11:00Z",
+      "closedAt": "2026-12-01T14:10:50Z",
+      "mergedAt": "2026-12-01T14:10:50Z",
+      "authorLogin": "ameliejyc",
+      "labels": [
+        "team-core-extension-ux",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48416,
+      "title": "test(solana): add send SPL token e2e specs with local USDC fixtures",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48416",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T09:59:07Z",
+      "updatedAt": "2026-12-03T17:51:39Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "taran-a",
+      "labels": [
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48419,
+      "title": "test: fix flaky test `MetaMask onboarding Creates a new wallet, sets up a secure password, and doesn't complete the onboarding process and refreshes the page`",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48419",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T10:09:58Z",
+      "updatedAt": "2026-12-02T07:57:27Z",
+      "closedAt": "2026-12-02T07:57:19Z",
+      "mergedAt": "2026-12-02T07:57:19Z",
+      "authorLogin": "seaona",
+      "labels": [
+        "flaky tests",
+        "team-qa",
+        "no-changelog",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48420,
+      "title": "feat(subscription): recognize cross-client Money Plus membership",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48420",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T10:49:28Z",
+      "updatedAt": "2026-12-02T03:49:26Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "tuna1207",
+      "labels": [
+        "size-M",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48421,
+      "title": "fix(confirmations): fail closed on NFT classification for approvals",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48421",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T11:23:52Z",
+      "updatedAt": "2026-12-03T16:32:08Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "OGPoyraz",
+      "labels": [
+        "INVALID-PR-TEMPLATE",
+        "team-confirmations",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48422,
+      "title": "feat(pay): log missing mobile mm_pay analytics properties on extension",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48422",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T11:23:59Z",
+      "updatedAt": "2026-12-03T14:14:01Z",
+      "closedAt": "2026-12-03T14:13:52Z",
+      "mergedAt": "2026-12-03T14:13:51Z",
+      "authorLogin": "dan437",
+      "labels": [
+        "team-confirmations",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48423,
+      "title": "feat: add persistence to hyperliquid connection bar and update UI",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48423",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T11:50:52Z",
+      "updatedAt": "2026-12-02T11:09:39Z",
+      "closedAt": "2026-12-02T11:09:29Z",
+      "mergedAt": "2026-12-02T11:09:28Z",
+      "authorLogin": "ameliejyc",
+      "labels": [
+        "team-core-extension-ux",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48424,
+      "title": "fix(deps): update transaction-controller and transaction-pay-controller versions",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48424",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T13:20:45Z",
+      "updatedAt": "2026-12-02T11:36:33Z",
+      "closedAt": "2026-12-02T11:36:24Z",
+      "mergedAt": "2026-12-02T11:36:24Z",
+      "authorLogin": "OGPoyraz",
+      "labels": [
+        "INVALID-PR-TEMPLATE",
+        "team-confirmations",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48425,
+      "title": "bump: `@metamask/client-mcp-core` to 0.16.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48425",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T13:57:36Z",
+      "updatedAt": "2026-12-02T10:29:52Z",
+      "closedAt": "2026-12-02T10:29:43Z",
+      "mergedAt": "2026-12-02T10:29:43Z",
+      "authorLogin": "pnarayanaswamy",
+      "labels": [
+        "team-qa",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48427,
+      "title": "feat: add homepage balance breakdown behind a feature flag",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48427",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-01T16:09:37Z",
+      "updatedAt": "2026-12-02T15:14:59Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "ameliejyc",
+      "labels": [
+        "team-core-extension-ux",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48428,
+      "title": "feat(sentry): Client-side error sampling so Sentry Growth Limits can replace the DSN rate limit",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48428",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T16:26:46Z",
+      "updatedAt": "2026-12-02T11:06:14Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48429,
+      "title": "feat(sentry): Per-error sample rates so the noisiest errors can be sampled below the rest",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48429",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-01T17:05:06Z",
+      "updatedAt": "2026-12-02T11:09:45Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "DO-NOT-MERGE",
+        "team-extension-platform",
+        "size-M",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48431,
+      "title": "chore: eslint-plugin-design-tokens to 2.1.0 and enable spacing-grid rules",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48431",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T18:35:27Z",
+      "updatedAt": "2026-12-04T02:09:23Z",
+      "closedAt": "2026-12-04T02:09:15Z",
+      "mergedAt": "2026-12-04T02:09:15Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48432,
+      "title": "chore: bump @metamask/eslint-plugin-design-tokens to ^2.0.1",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48432",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T19:00:07Z",
+      "updatedAt": "2026-12-01T21:26:55Z",
+      "closedAt": "2026-12-01T21:26:45Z",
+      "mergedAt": "2026-12-01T21:26:45Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48434,
+      "title": "bump: fix audit advisories for cross-spawn and glob cp-13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48434",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T19:29:46Z",
+      "updatedAt": "2026-12-01T21:30:03Z",
+      "closedAt": "2026-12-01T21:29:52Z",
+      "mergedAt": "2026-12-01T21:29:51Z",
+      "authorLogin": "HowardBraham",
+      "labels": [
+        "team-extension-platform",
+        "size-XS",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48437,
+      "title": "release(runway): cherry-pick bump: fix audit advisories for cross-spawn and glob",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48437",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T21:31:08Z",
+      "updatedAt": "2026-12-02T10:07:34Z",
+      "closedAt": "2026-12-01T22:53:46Z",
+      "mergedAt": "2026-12-01T22:53:46Z",
+      "authorLogin": "runway-github[bot]",
+      "labels": [
+        "team-bots",
+        "risk:low",
+        "release-13.60.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48438,
+      "title": "chore(deps): bump `@lavamoat/webpack` from `3.0.1` to `3.0.2` for indexed module resource lookups cp-13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48438",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T21:37:28Z",
+      "updatedAt": "2026-12-03T17:44:07Z",
+      "closedAt": "2026-12-03T16:07:30Z",
+      "mergedAt": "2026-12-03T16:07:30Z",
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XS",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48439,
+      "title": "fix(rewards): clear preserve-manual-memoization suppressions",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48439",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-01T21:54:46Z",
+      "updatedAt": "2026-12-02T19:37:04Z",
+      "closedAt": "2026-12-02T19:36:52Z",
+      "mergedAt": "2026-12-02T19:36:51Z",
+      "authorLogin": "sophieqgu",
+      "labels": [
+        "INVALID-PR-TEMPLATE",
+        "no-changelog",
+        "size-S",
+        "team-rewards"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48441,
+      "title": "feat: Remove hardware wallet directly from manage accounts screen",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48441",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T00:12:31Z",
+      "updatedAt": "2026-12-03T21:20:57Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "owencraston",
+      "labels": [
+        "team-accounts-framework",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48444,
+      "title": "feat(subscription): show the Orange member badge on subscription fees",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48444",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T03:25:43Z",
+      "updatedAt": "2026-12-03T18:16:32Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "lionellbriones",
+      "labels": [
+        "size-M",
+        "team-subscriptions"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48446,
+      "title": "test: fix flaky test Send ERC20 - Max Balance Validation reflects a WebSocket balance update in the Tokens list and Send \"Max\"",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48446",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T08:36:15Z",
+      "updatedAt": "2026-12-02T11:04:00Z",
+      "closedAt": "2026-12-02T11:03:43Z",
+      "mergedAt": "2026-12-02T11:03:43Z",
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48447,
+      "title": "test: fix flaky test Ledger Swap swaps ETH to DAI",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48447",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T08:45:06Z",
+      "updatedAt": "2026-12-02T11:29:50Z",
+      "closedAt": "2026-12-02T11:29:41Z",
+      "mergedAt": "2026-12-02T11:29:41Z",
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48448,
+      "title": "test(solana): add swap e2e spec with static Solana node mocks",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48448",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T08:54:36Z",
+      "updatedAt": "2026-12-03T17:51:51Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "taran-a",
+      "labels": [
+        "team-networks",
+        "size-L"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48449,
+      "title": "test: fix flaky test Survey should show 2 surveys, and then none",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48449",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T08:55:31Z",
+      "updatedAt": "2026-12-02T11:03:53Z",
+      "closedAt": "2026-12-02T11:03:43Z",
+      "mergedAt": "2026-12-02T11:03:43Z",
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48450,
+      "title": "chore(perps): remove unused perps barrels and dead types",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48450",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T10:08:49Z",
+      "updatedAt": "2026-12-02T23:00:02Z",
+      "closedAt": "2026-12-02T22:59:52Z",
+      "mergedAt": "2026-12-02T22:59:52Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48451,
+      "title": "chore(perps): remove unused candle chart mock data",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48451",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T10:08:53Z",
+      "updatedAt": "2026-12-03T07:21:19Z",
+      "closedAt": "2026-12-03T07:21:10Z",
+      "mergedAt": "2026-12-03T07:21:10Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-L"
+      ],
+      "additions": 0,
+      "deletions": 710,
+      "changedFiles": 1,
+      "reviews": [
+        {
+          "id": 6164969123,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T06:51:25Z",
+          "authorLogin": "juanmigdr"
+        }
+      ]
+    },
+    {
+      "number": 48452,
+      "title": "chore(accounts): remove unused barrel files",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48452",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T10:08:54Z",
+      "updatedAt": "2026-12-02T22:40:01Z",
+      "closedAt": "2026-12-02T22:39:50Z",
+      "mergedAt": "2026-12-02T22:39:50Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48453,
+      "title": "chore(core-ux): remove unused price component, toast types, and barrel",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48453",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T10:08:56Z",
+      "updatedAt": "2026-12-02T23:00:10Z",
+      "closedAt": "2026-12-02T22:59:52Z",
+      "mergedAt": "2026-12-02T22:59:52Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48454,
+      "title": "chore(core-ux): remove unused class selectors",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48454",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T10:08:56Z",
+      "updatedAt": "2026-12-02T22:59:55Z",
+      "closedAt": "2026-12-02T22:59:52Z",
+      "mergedAt": "2026-12-02T22:59:52Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48455,
+      "title": "fix: Block React Router ReDoS from repeated slashes in links cp-13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48455",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T11:04:38Z",
+      "updatedAt": "2026-12-03T14:48:42Z",
+      "closedAt": "2026-12-03T14:48:32Z",
+      "mergedAt": "2026-12-03T14:48:32Z",
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-M",
+        "skip-release-validation",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48456,
+      "title": "feat(confirmations): block Pay confirm until a quote is available",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48456",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T11:07:30Z",
+      "updatedAt": "2026-12-03T17:01:23Z",
+      "closedAt": "2026-12-03T17:01:12Z",
+      "mergedAt": "2026-12-03T17:01:12Z",
+      "authorLogin": "dan437",
+      "labels": [
+        "team-confirmations",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48457,
+      "title": "fix: hide irrelevant non-evm testnets private key import",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48457",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T11:25:18Z",
+      "updatedAt": "2026-12-03T17:41:41Z",
+      "closedAt": "2026-12-03T17:41:26Z",
+      "mergedAt": "2026-12-03T17:41:26Z",
+      "authorLogin": "maxime-oe",
+      "labels": [
+        "size-S",
+        "team-emerging-opportunities"
+      ],
+      "additions": 55,
+      "deletions": 2,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6173444397,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T16:01:45Z",
+          "authorLogin": "sahar-fehri"
+        }
+      ]
+    },
+    {
+      "number": 48458,
+      "title": "fix(sentry): raise Swap Quote Fetch trace sample rate to 0.5%",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48458",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T11:59:21Z",
+      "updatedAt": "2026-12-02T16:06:08Z",
+      "closedAt": "2026-12-02T16:03:22Z",
+      "mergedAt": "2026-12-02T16:03:22Z",
+      "authorLogin": "bfullam",
+      "labels": [
+        "team-swaps-and-bridge",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48459,
+      "title": "feat(wallet-overview): animate account balance digits",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48459",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T12:05:35Z",
+      "updatedAt": "2026-12-03T17:17:04Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "NidhiKJha",
+      "labels": [
+        "team-core-extension-ux",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48460,
+      "title": "chore(deps): remove unused siwe-parser yarn patch and resolution",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48460",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T13:46:38Z",
+      "updatedAt": "2026-12-02T14:15:49Z",
+      "closedAt": "2026-12-02T14:15:38Z",
+      "mergedAt": "2026-12-02T14:15:38Z",
+      "authorLogin": "cryptodev-2s",
+      "labels": [
+        "size-S",
+        "team-core-platform",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48461,
+      "title": "fix(profile-metrics): bump controller to 5.3.0, patch nonce error handling, and reset proof backfill state (migration 239)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48461",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T14:01:11Z",
+      "updatedAt": "2026-12-02T15:47:36Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "mathieuartu",
+      "labels": [
+        "team-accounts-framework",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48462,
+      "title": "chore: test multichain api middleware preview from core #11885",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48462",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-02T14:19:42Z",
+      "updatedAt": "2026-12-03T23:46:56Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "cryptodev-2s",
+      "labels": [
+        "size-M",
+        "team-core-platform"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48464,
+      "title": "bump: fix all audit advisories except `react-router` cp-13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48464",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T15:23:39Z",
+      "updatedAt": "2026-12-03T02:07:59Z",
+      "closedAt": "2026-12-03T02:07:50Z",
+      "mergedAt": "2026-12-03T02:07:50Z",
+      "authorLogin": "HowardBraham",
+      "labels": [
+        "team-extension-platform",
+        "size-M",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48465,
+      "title": "ci: remind teams about open Dependabot PRs",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48465",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-02T15:40:34Z",
+      "updatedAt": "2026-12-02T15:59:15Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "cryptodev-2s",
+      "labels": [
+        "size-S",
+        "team-core-platform"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48466,
+      "title": "feat(qr-sync): use the 3D failure illustration on the sync error screen",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48466",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T16:33:09Z",
+      "updatedAt": "2026-12-03T11:14:21Z",
+      "closedAt": "2026-12-03T11:14:12Z",
+      "mergedAt": "2026-12-03T11:14:12Z",
+      "authorLogin": "NidhiKJha",
+      "labels": [
+        "team-core-extension-ux",
+        "size-S"
+      ],
+      "additions": 20,
+      "deletions": 11,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6168584874,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T11:10:59Z",
+          "authorLogin": "dawnseeker8"
+        }
+      ]
+    },
+    {
+      "number": 48468,
+      "title": "fix(assets): restore onboarding gate for basic functionality",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48468",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-02T21:05:11Z",
+      "updatedAt": "2026-12-03T14:38:20Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davibroc",
+      "labels": [
+        "team-qa",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48470,
+      "title": "chore: upgrade @metamask/design-system-react to 0.55.1",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48470",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-02T23:49:16Z",
+      "updatedAt": "2026-12-03T08:19:00Z",
+      "closedAt": "2026-12-03T08:18:52Z",
+      "mergedAt": "2026-12-03T08:18:51Z",
+      "authorLogin": "georgewrmarshall",
+      "labels": [
+        "team-design-system",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48471,
+      "title": "fix: skip transactions with missing chainId",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48471",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T03:31:50Z",
+      "updatedAt": "2026-12-03T14:40:04Z",
+      "closedAt": "2026-12-03T14:39:53Z",
+      "mergedAt": "2026-12-03T14:39:53Z",
+      "authorLogin": "n3ps",
+      "labels": [
+        "team-core-extension-ux",
+        "size-S"
+      ],
+      "additions": 70,
+      "deletions": 1,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6171441601,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T14:12:07Z",
+          "authorLogin": "sahar-fehri"
+        }
+      ]
+    },
+    {
+      "number": 48472,
+      "title": "release(runway): cherry-pick bump: fix all audit advisories except `react-router`",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48472",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T03:33:18Z",
+      "updatedAt": "2026-12-03T10:07:17Z",
+      "closedAt": "2026-12-03T04:19:52Z",
+      "mergedAt": "2026-12-03T04:19:52Z",
+      "authorLogin": "runway-github[bot]",
+      "labels": [
+        "team-bots",
+        "risk:medium",
+        "release-13.60.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48473,
+      "title": "fix(confirmations): surface hardware wallet errors for cancel and speed-up",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48473",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T04:09:50Z",
+      "updatedAt": "2026-12-03T10:59:55Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "montelaidev",
+      "labels": [
+        "team-accounts-framework",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48475,
+      "title": "feat(braze): add Braze home banners",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48475",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T09:28:21Z",
+      "updatedAt": "2026-12-03T16:46:23Z",
+      "closedAt": "2026-12-03T16:46:12Z",
+      "mergedAt": "2026-12-03T16:46:11Z",
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-XL",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48476,
+      "title": "fix: skip legacy transactions without chainId",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48476",
+      "state": "CLOSED",
+      "draft": false,
+      "createdAt": "2026-12-03T09:48:52Z",
+      "updatedAt": "2026-12-03T14:12:54Z",
+      "closedAt": "2026-12-03T14:12:39Z",
+      "mergedAt": null,
+      "authorLogin": "sahar-fehri",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "additions": 147,
+      "deletions": 0,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6170022208,
+          "state": "COMMENTED",
+          "submittedAt": "2026-12-03T12:42:36Z",
+          "authorLogin": "sahar-fehri"
+        }
+      ]
+    },
+    {
+      "number": 48477,
+      "title": "test: fix flaky test Critical errors shows critical error screen when background is unresponsive",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48477",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T09:53:12Z",
+      "updatedAt": "2026-12-03T16:09:01Z",
+      "closedAt": "2026-12-03T16:08:51Z",
+      "mergedAt": "2026-12-03T16:08:51Z",
+      "authorLogin": "Unik0rnMaggie",
+      "labels": [
+        "flaky tests",
+        "team-qa",
+        "no-changelog",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48478,
+      "title": "test: use the endpoint definitions in the remaining E2E API mocks and add @metamaskbot update-api-mocks (MMQA-2037) (3/3)",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48478",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T10:10:43Z",
+      "updatedAt": "2026-12-03T19:23:55Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "javiergarciavera",
+      "labels": [
+        "team-qa",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48479,
+      "title": "test: fix flaky test forgot password unlock after slow lock",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48479",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T10:19:41Z",
+      "updatedAt": "2026-12-04T07:08:46Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48480,
+      "title": "test: fix flaky test account syncing multiple SRPs adds accounts and sync them",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48480",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T10:21:23Z",
+      "updatedAt": "2026-12-03T14:36:53Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48481,
+      "title": "test: fix flaky test unlock wallet with passkey after onboarding",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48481",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T10:30:16Z",
+      "updatedAt": "2026-12-03T10:56:32Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "LeVinhGithub",
+      "labels": [
+        "team-qa",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48482,
+      "title": "fix(confirmations): clear Money deposit pending state after raw percentage presets",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48482",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T11:58:55Z",
+      "updatedAt": "2026-12-03T14:59:46Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "cursor[bot]",
+      "labels": [
+        "team-bots",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48483,
+      "title": "chore: add migration to remove local txs with no chainId",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48483",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T12:38:36Z",
+      "updatedAt": "2026-12-03T16:02:28Z",
+      "closedAt": "2026-12-03T16:02:17Z",
+      "mergedAt": "2026-12-03T16:02:17Z",
+      "authorLogin": "ameliejyc",
+      "labels": [
+        "team-core-extension-ux",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48484,
+      "title": "fix: show current time in advanced line chart header at rest",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48484",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T13:49:17Z",
+      "updatedAt": "2026-12-03T14:57:43Z",
+      "closedAt": "2026-12-03T14:57:32Z",
+      "mergedAt": "2026-12-03T14:57:32Z",
+      "authorLogin": "sahar-fehri",
+      "labels": [
+        "team-assets",
+        "size-S"
+      ],
+      "additions": 67,
+      "deletions": 1,
+      "changedFiles": 2,
+      "reviews": [
+        {
+          "id": 6171497055,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T14:15:15Z",
+          "authorLogin": "salimtb"
+        },
+        {
+          "id": 6171497869,
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T14:15:17Z",
+          "authorLogin": "juanmigdr"
+        }
+      ]
+    },
+    {
+      "number": 48485,
+      "title": "chore: Bump `permission-controller`",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48485",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T14:07:09Z",
+      "updatedAt": "2026-12-03T15:58:06Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "FrederikBolding",
+      "labels": [
+        "size-M",
+        "team-core-platform"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48486,
+      "title": "fix(sentry): Keep Puppeteer automation errors out of Sentry",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48486",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T14:12:19Z",
+      "updatedAt": "2026-12-03T14:38:37Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-S",
+        "release-13.61.0"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48487,
+      "title": "release(runway): cherry-pick fix: Block React Router ReDoS from repeated slashes in links",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48487",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T14:48:47Z",
+      "updatedAt": "2026-12-03T15:26:07Z",
+      "closedAt": "2026-12-03T15:25:56Z",
+      "mergedAt": "2026-12-03T15:25:56Z",
+      "authorLogin": "runway-github[bot]",
+      "labels": [
+        "team-bots",
+        "risk:medium"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48488,
+      "title": "feat: fix TDP balance row",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48488",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T14:54:25Z",
+      "updatedAt": "2026-12-03T15:20:42Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "sahar-fehri",
+      "labels": [
+        "team-assets",
+        "size-M"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48489,
+      "title": "perf(webpack): group vendor chunks by entry point",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48489",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T15:04:37Z",
+      "updatedAt": "2026-12-04T07:09:13Z",
+      "closedAt": "2026-12-03T18:47:54Z",
+      "mergedAt": "2026-12-03T18:47:54Z",
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48490,
+      "title": "perf: load the account intro animation on demand",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48490",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T15:04:53Z",
+      "updatedAt": "2026-12-03T17:11:55Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48491,
+      "title": "perf: load Snap Markdown rendering on demand",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48491",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T15:04:58Z",
+      "updatedAt": "2026-12-03T15:27:09Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48492,
+      "title": "fix(background): skip connectWindowPostMessage on disconnected ports",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48492",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T15:25:27Z",
+      "updatedAt": "2026-12-03T21:05:09Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "gauthierpetetin",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48493,
+      "title": "refactor: migrate permissions redirect to the design system",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48493",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T15:38:53Z",
+      "updatedAt": "2026-12-03T15:44:49Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "VedanthB",
+      "labels": [
+        "external-contributor",
+        "INVALID-PR-TEMPLATE"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48494,
+      "title": "chore: bump @metamask/client-mcp-core to 0.16.1",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48494",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T16:07:36Z",
+      "updatedAt": "2026-12-03T17:37:10Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "cryptotavares",
+      "labels": [
+        "team-confirmations",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48495,
+      "title": "release(runway): cherry-pick chore(deps): bump `@lavamoat/webpack` from `3.0.1` to `3.0.2` for indexed module resource lookups",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48495",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T16:13:28Z",
+      "updatedAt": "2026-12-03T16:54:48Z",
+      "closedAt": "2026-12-03T16:54:36Z",
+      "mergedAt": "2026-12-03T16:54:36Z",
+      "authorLogin": "runway-github[bot]",
+      "labels": [
+        "team-bots",
+        "risk:low"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48496,
+      "title": "feat: bump bitcoin-wallet-snap-3.5.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48496",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T16:15:03Z",
+      "updatedAt": "2026-12-03T17:41:35Z",
+      "closedAt": "2026-12-03T17:41:26Z",
+      "mergedAt": "2026-12-03T17:41:26Z",
+      "authorLogin": "Battambang",
+      "labels": [
+        "team-networks",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48497,
+      "title": "release: release-changelog/13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48497",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T16:56:45Z",
+      "updatedAt": "2026-12-03T16:57:10Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "metamask-ci[bot]",
+      "labels": [
+        "team-bots"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48498,
+      "title": "feat(braze): add stale-while-revalidate banner refresh",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48498",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T17:07:10Z",
+      "updatedAt": "2026-12-03T18:01:13Z",
+      "closedAt": "2026-12-03T18:01:03Z",
+      "mergedAt": "2026-12-03T18:01:03Z",
+      "authorLogin": "baptiste-marchand",
+      "labels": [
+        "size-M",
+        "team-engagement"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48499,
+      "title": "fix: supress non-error from surfacing to Sentry during token request …",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48499",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T17:17:44Z",
+      "updatedAt": "2026-12-03T17:43:36Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "SteP-n-s",
+      "labels": [
+        "team-swaps-and-bridge",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48500,
+      "title": "fix(ci): Stop one failed geckodriver download from failing Firefox jobs",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48500",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-03T18:43:30Z",
+      "updatedAt": "2026-12-04T07:03:05Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "MajorLift",
+      "labels": [
+        "team-extension-platform",
+        "size-XS"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48501,
+      "title": "fix: stabilize generated LavaMoat Webpack policy notes",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48501",
+      "state": "MERGED",
+      "draft": false,
+      "createdAt": "2026-12-03T19:50:19Z",
+      "updatedAt": "2026-12-04T05:08:10Z",
+      "closedAt": "2026-12-04T05:08:01Z",
+      "mergedAt": "2026-12-04T05:08:01Z",
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-S"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48503,
+      "title": "fix(background): cancel disconnected ports during startup",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48503",
+      "state": "OPEN",
+      "draft": true,
+      "createdAt": "2026-12-03T21:58:46Z",
+      "updatedAt": "2026-12-03T23:10:50Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "davidmurdoch",
+      "labels": [
+        "team-extension-platform",
+        "size-XL"
+      ],
+      "reviews": []
+    },
+    {
+      "number": 48506,
+      "title": "bump: dompurify to 3.5.0 to fix audit cp-13.60.0",
+      "url": "https://github.com/MetaMask/metamask-extension/pull/48506",
+      "state": "OPEN",
+      "draft": false,
+      "createdAt": "2026-12-04T05:07:18Z",
+      "updatedAt": "2026-12-04T06:22:10Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "authorLogin": "HowardBraham",
+      "labels": [
+        "team-extension-platform",
+        "size-S",
+        "skip-release-validation"
+      ],
+      "reviews": []
+    }
+  ]
+}

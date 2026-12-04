@@ -9,15 +9,15 @@
     },
     "MetaMask/metamask-mobile|2026-11": {
       "status": "complete",
-      "completeness": "asOfCutoff",
-      "collectedAt": "2026-11-09T09:55:17.000Z",
-      "prCount": 834
+      "completeness": "monthEnd",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 2365
     },
     "MetaMask/metamask-extension|2026-11": {
       "status": "complete",
-      "completeness": "asOfCutoff",
-      "collectedAt": "2026-11-09T09:55:17.000Z",
-      "prCount": 440
+      "completeness": "monthEnd",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 1036
     },
     "MetaMask/metamask-extension|2026-10": {
       "status": "complete",
@@ -27,9 +27,9 @@
     },
     "MetaMask/core|2026-11": {
       "status": "complete",
-      "completeness": "asOfCutoff",
-      "collectedAt": "2026-11-09T09:55:17.000Z",
-      "prCount": 247
+      "completeness": "monthEnd",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 1216
     },
     "MetaMask/core|2026-10": {
       "status": "complete",
@@ -97,12 +97,6 @@
       "collectedAt": "2026-11-07T15:34:41.902Z",
       "prCount": 625
     },
-    "MetaMask/metamask-mobile|2025-11": {
-      "status": "complete",
-      "completeness": "monthEnd",
-      "collectedAt": "2026-11-07T15:34:41.902Z",
-      "prCount": 1055
-    },
     "MetaMask/metamask-extension|2026-09": {
       "status": "complete",
       "completeness": "monthEnd",
@@ -162,12 +156,6 @@
       "completeness": "monthEnd",
       "collectedAt": "2026-11-07T17:38:15.198Z",
       "prCount": 483
-    },
-    "MetaMask/metamask-extension|2025-11": {
-      "status": "complete",
-      "completeness": "monthEnd",
-      "collectedAt": "2026-11-07T17:38:15.198Z",
-      "prCount": 687
     },
     "MetaMask/core|2026-09": {
       "status": "complete",
@@ -229,11 +217,23 @@
       "collectedAt": "2026-11-07T19:57:43.809Z",
       "prCount": 212
     },
-    "MetaMask/core|2025-11": {
+    "MetaMask/metamask-mobile|2026-12": {
       "status": "complete",
-      "completeness": "monthEnd",
-      "collectedAt": "2026-11-07T19:57:43.809Z",
-      "prCount": 231
+      "completeness": "asOfCutoff",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 585
+    },
+    "MetaMask/metamask-extension|2026-12": {
+      "status": "complete",
+      "completeness": "asOfCutoff",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 202
+    },
+    "MetaMask/core|2026-12": {
+      "status": "complete",
+      "completeness": "asOfCutoff",
+      "collectedAt": "2026-12-04T06:42:14.000Z",
+      "prCount": 142
     }
   }
 }
