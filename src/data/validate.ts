@@ -2,13 +2,18 @@ import {
   type CoverageEntry,
   type CoverageStatus,
   type DashboardData,
+  type FirstReviewSample,
   type MonthEntry,
   type Ownership,
   type OwnershipReason,
   type PrEntry,
   type PrState,
+  type ReviewerMonthEntry,
+  type TeamMergeSample,
+  type TrendMonthEntry,
+  type WeekEntry,
 } from './types'
-import { isValidISOTimestamp, isValidMonthKey } from './format'
+import { isMondayMidnightUtc, isValidISOTimestamp, isValidMonthKey, isValidWeekKey, isoWeekKeyFromIso } from './format'
 
 export interface ValidationIssue {
   path: string
@@ -298,6 +303,99 @@ export function validateDashboardData(data: DashboardData): ValidationResult {
     })
   }
 
+  const countFields: [keyof WeekEntry, string][] = [
+    ['internalReviewedPrs', 'internalReviewedPrs'],
+    ['externalReviewedPrs', 'externalReviewedPrs'],
+    ['reviewSubmissions', 'reviewSubmissions'],
+    ['reviewedUnmergedPrs', 'reviewedUnmergedPrs'],
+    ['mergedInternalPrs', 'mergedInternalPrs'],
+    ['mergedExternalReviewedPrs', 'mergedExternalReviewedPrs'],
+  ]
+
+  if (!Array.isArray(at('weeks'))) {
+    errors.push({ path: '$.weeks', message: 'expected an array' })
+  } else {
+    const seenWeek = new Set<string>()
+    data.weeks.forEach((entry: WeekEntry, i: number) => {
+      const path = `$.weeks[${i}]`
+      if (!isRecord(entry)) {
+        errors.push({ path, message: 'expected an object' })
+        return
+      }
+      if (!isValidWeekKey(entry.week)) {
+        errors.push({ path: `${path}.week`, message: `expected YYYY-Www, got ${JSON.stringify(entry.week)}` })
+      }
+      if (typeof entry.weekStart !== 'string' || !isMondayMidnightUtc(entry.weekStart)) {
+        errors.push({ path: `${path}.weekStart`, message: 'expected Monday 00:00:00.000Z' })
+      } else if (isValidWeekKey(entry.week) && isoWeekKeyFromIso(entry.weekStart) !== entry.week) {
+        errors.push({ path: `${path}.week`, message: `week ${entry.week} does not match weekStart` })
+      }
+      if (typeof entry.repo !== 'string' || entry.repo === '') {
+        errors.push({ path: `${path}.repo`, message: 'expected a non-empty string' })
+      }
+      if (typeof entry.partial !== 'boolean') {
+        errors.push({ path: `${path}.partial`, message: 'expected a boolean' })
+      }
+      const key = `${entry.repo}|${entry.week}`
+      if (seenWeek.has(key)) {
+        warnings.push({ path, message: `duplicate entry for repo ${entry.repo}, week ${entry.week}` })
+      }
+      seenWeek.add(key)
+      for (const [field, label] of countFields) {
+        checkNonNegativeInt(entry[field], `${path}.${label}`, errors)
+      }
+    })
+  }
+
+  const rangeStartMs = isRecord(range) && isValidISOTimestamp(range.start) ? Date.parse(range.start) : NaN
+  const rangeEndMs = isRecord(range) && isValidISOTimestamp(range.end) ? Date.parse(range.end) : NaN
+
+  if (!Array.isArray(at('firstReviews'))) {
+    errors.push({ path: '$.firstReviews', message: 'expected an array' })
+  } else {
+    data.firstReviews.forEach((sample: FirstReviewSample, i: number) => {
+      const path = `$.firstReviews[${i}]`
+      if (!isRecord(sample)) {
+        errors.push({ path, message: 'expected an object' })
+        return
+      }
+      if (typeof sample.repo !== 'string' || sample.repo === '') {
+        errors.push({ path: `${path}.repo`, message: 'expected a non-empty string' })
+      }
+      checkEnum(sample.ownership, OWNERSHIPS, `${path}.ownership`, errors)
+      if (!isValidISOTimestamp(sample.at)) {
+        errors.push({ path: `${path}.at`, message: 'expected an ISO timestamp' })
+      } else if (Number.isFinite(rangeStartMs) && (Date.parse(sample.at) < rangeStartMs || Date.parse(sample.at) >= rangeEndMs)) {
+        errors.push({ path: `${path}.at`, message: 'timestamp falls outside the collection range' })
+      }
+      checkNonNegativeInt(sample.minutes, `${path}.minutes`, errors)
+    })
+  }
+
+  if (!Array.isArray(at('teamMerges'))) {
+    errors.push({ path: '$.teamMerges', message: 'expected an array' })
+  } else {
+    data.teamMerges.forEach((sample: TeamMergeSample, i: number) => {
+      const path = `$.teamMerges[${i}]`
+      if (!isRecord(sample)) {
+        errors.push({ path, message: 'expected an object' })
+        return
+      }
+      if (typeof sample.repo !== 'string' || sample.repo === '') {
+        errors.push({ path: `${path}.repo`, message: 'expected a non-empty string' })
+      }
+      if (!isValidISOTimestamp(sample.mergedAt)) {
+        errors.push({ path: `${path}.mergedAt`, message: 'expected an ISO timestamp' })
+      } else if (
+        Number.isFinite(rangeStartMs) &&
+        (Date.parse(sample.mergedAt) < rangeStartMs || Date.parse(sample.mergedAt) >= rangeEndMs)
+      ) {
+        errors.push({ path: `${path}.mergedAt`, message: 'timestamp falls outside the collection range' })
+      }
+      checkNonNegativeInt(sample.minutes, `${path}.minutes`, errors)
+    })
+  }
+
   // Cross-check (warning): months[] aggregates vs PR-level derivation.
   if (errors.length === 0 && monthsArr.length > 0) {
     const derived = deriveAggregatesFromPrs(data.prs)
@@ -325,6 +423,95 @@ export function validateDashboardData(data: DashboardData): ValidationResult {
         })
       }
     }
+  }
+
+  // Roster and trend rows are additive. A snapshot aggregated before they
+  // existed still renders the original charts; the new sections stay hidden
+  // and the gap is reported rather than failing the whole file.
+  if (monthsArr.length > 0 && !Array.isArray(at('reviewers'))) {
+    warnings.push({
+      path: '$.reviewers',
+      message: 'reviewer breakdown is absent; this snapshot was aggregated before roster rows existed',
+    })
+  }
+  if (monthsArr.length > 0 && !Array.isArray(at('trends'))) {
+    warnings.push({
+      path: '$.trends',
+      message: 'trend rows are absent; this snapshot was aggregated before pace and size rows existed',
+    })
+  }
+  if (Array.isArray(at('reviewers'))) {
+    const seen = new Set<string>()
+    ;(data.reviewers as ReviewerMonthEntry[]).forEach((row, i) => {
+      const path = `$.reviewers[${i}]`
+      if (!isRecord(row)) {
+        errors.push({ path, message: 'expected an object' })
+        return
+      }
+      if (!isValidMonthKey(row.month)) errors.push({ path: `${path}.month`, message: 'expected YYYY-MM' })
+      if (typeof row.repo !== 'string' || row.repo === '') errors.push({ path: `${path}.repo`, message: 'expected a non-empty string' })
+      if (typeof row.login !== 'string' || row.login === '') errors.push({ path: `${path}.login`, message: 'expected a non-empty string' })
+      const id = `${row.repo}|${row.month}|${row.login}`
+      if (seen.has(id)) warnings.push({ path, message: `duplicate reviewer row ${id}` })
+      seen.add(id)
+      for (const field of ['reviewSubmissions', 'reviewedPrs', 'approvals', 'changesRequested', 'comments', 'dismissed'] as const) {
+        checkNonNegativeInt(row[field], `${path}.${field}`, errors)
+      }
+    })
+  }
+  if (Array.isArray(at('trends'))) {
+    const seen = new Set<string>()
+    ;(data.trends as TrendMonthEntry[]).forEach((row, i) => {
+      const path = `$.trends[${i}]`
+      if (!isRecord(row)) {
+        errors.push({ path, message: 'expected an object' })
+        return
+      }
+      if (!isValidMonthKey(row.month)) errors.push({ path: `${path}.month`, message: 'expected YYYY-MM' })
+      if (typeof row.repo !== 'string' || row.repo === '') errors.push({ path: `${path}.repo`, message: 'expected a non-empty string' })
+      const id = `${row.repo}|${row.month}`
+      if (seen.has(id)) warnings.push({ path, message: `duplicate trend row ${id}` })
+      seen.add(id)
+      for (const field of [
+        'approvals', 'changesRequested', 'comments', 'dismissed', 'reviewedPrs', 'multiReviewerPrs',
+        'firstReviews', 'reviewedMerges', 'sizedReviewedPrs', 'sizeSmall', 'sizeMedium', 'sizeLarge', 'sizeXLarge',
+      ] as const) {
+        checkNonNegativeInt(row[field], `${path}.${field}`, errors)
+      }
+      for (const field of ['medianMinutesToFirstReview', 'medianMinutesReviewToMerge', 'medianChangedLines', 'medianChangedFiles'] as const) {
+        const value = row[field]
+        if (value !== null && (typeof value !== 'number' || !Number.isInteger(value) || value < 0)) {
+          errors.push({ path: `${path}.${field}`, message: 'expected a non-negative integer or null' })
+        }
+      }
+      if (isRecord(row)) {
+        const buckets = (row.sizeSmall ?? 0) + (row.sizeMedium ?? 0) + (row.sizeLarge ?? 0) + (row.sizeXLarge ?? 0)
+        if (
+          typeof row.sizedReviewedPrs === 'number' &&
+          buckets !== row.sizedReviewedPrs
+        ) {
+          errors.push({ path, message: 'size buckets must sum to sizedReviewedPrs' })
+        }
+        if (row.medianMinutesToFirstReview === null && row.firstReviews !== 0) {
+          errors.push({ path: `${path}.medianMinutesToFirstReview`, message: 'null median requires a zero sample' })
+        }
+        if (row.firstReviews === 0 && row.medianMinutesToFirstReview !== null) {
+          errors.push({ path: `${path}.medianMinutesToFirstReview`, message: 'zero samples require a null median' })
+        }
+        if (row.medianMinutesReviewToMerge === null && row.reviewedMerges !== 0) {
+          errors.push({ path: `${path}.medianMinutesReviewToMerge`, message: 'null median requires a zero sample' })
+        }
+        if (row.reviewedMerges === 0 && row.medianMinutesReviewToMerge !== null) {
+          errors.push({ path: `${path}.medianMinutesReviewToMerge`, message: 'zero samples require a null median' })
+        }
+        if (row.medianChangedLines === null && row.sizedReviewedPrs !== 0) {
+          errors.push({ path: `${path}.medianChangedLines`, message: 'null median requires a zero sample' })
+        }
+        if (row.sizedReviewedPrs === 0 && (row.medianChangedLines !== null || row.medianChangedFiles !== null)) {
+          errors.push({ path: `${path}.medianChangedLines`, message: 'zero sized PRs require null size medians' })
+        }
+      }
+    })
   }
 
   return { errors, warnings }

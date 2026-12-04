@@ -86,10 +86,11 @@ vercel deploy --prebuilt --prod    # production deployment (see below)
 The repository and the production dashboard URL are **public by explicit
 owner decision** (recorded 2026-11-07; dates in this record were corrected
 from 2026-11-08 on 2026-11-07 — the original entries were written against a
-misread clock, the system UTC date was 2026-11-07): the dashboard shows team-level
-aggregates only (no individual reviewer metrics or names — enforced by tests),
-so publishing it publicly is acceptable. Real `data/dashboard.json` may be
-embedded in production builds.
+misread clock, the system UTC date was 2026-11-07): the dashboard shows
+team aggregates and, from methodology 1.1.0, review counts for the configured
+Assets roster (public GitHub logins already listed in `config/collector.json`).
+Review text, emails, and anyone outside that roster are not included. Real
+`data/dashboard.json` may be embedded in production builds.
 
 Historical context — the earlier posture (kept for the record):
 
@@ -137,8 +138,9 @@ What still holds regardless of visibility:
 - **Per-deploy records** (exact commit, tree composition, deployment id,
   URLs, verification, coverage at deploy time) live in [`docs/deploys/`](./deploys/),
   one file per production deploy ([`TEMPLATE.md`](./deploys/TEMPLATE.md) for
-  the next one). Latest: [2026-11-07 — first real-data
-  deploy](./deploys/2026-11-07.md), pinned by the tag `deploy/2026-11-07`.
+  the next one). Latest: [2026-11-09 — Daily: Team PRs first, non-draft only
+  (PR #22)](./deploys/2026-11-09-pr22.md), pinned by the tag
+  `deploy/2026-11-09-pr22`.
 - **The production tree is merged `main` — the combined app** (Daily at `/`
   and Historical at `/historical`, plus the preserved `#/today` / `#/history`
   legacy hash links — `#/today?…` being the live share-link format for Daily
